@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 528 528" color="rgb(23, 23, 23)" font-family="system-ui, sans-serif"><mask id="inline-svg-label-knockout" maskUnits="userSpaceOnUse" x="-100" y="-100" width="712" height="712"><rect x="-100" y="-100" width="712" height="712" fill="white"/><text x="256" y="330" font-size="240px" text-anchor="middle" font-family="sans-serif" fill="black" fill-opacity="1" font-style="normal" font-weight="400" letter-spacing="normal" dominant-baseline="auto" transform="matrix(1 0 0 1 0 0)" stroke="black" stroke-width="6" stroke-linejoin="round">🍽️</text></mask><style>
+.inline-svg-fills *:not(defs *, marker *, pattern *, clipPath *, mask *, symbol *, style *, title *, desc *, filter *, linearGradient *, radialGradient *) { stroke: none !important; marker: none !important; }
+.inline-svg-strokes *:not(defs *, marker *, pattern *, clipPath *, mask *, symbol *, style *, title *, desc *, filter *, linearGradient *, radialGradient *) { fill: none !important; }
+</style><g class="inline-svg-fills"><rect width="512" height="512" rx="96" fill="#f97316"/></g><g class="inline-svg-strokes" mask="url(#inline-svg-label-knockout)"><rect width="512" height="512" rx="96" fill="#f97316"/></g>
+  
+  
+<text x="256" y="330" font-size="240px" text-anchor="middle" font-family="sans-serif" fill="rgb(0, 0, 0)" fill-opacity="1" font-style="normal" font-weight="400" letter-spacing="normal" dominant-baseline="auto" transform="matrix(1 0 0 1 0 0)">🍽️</text></svg>
